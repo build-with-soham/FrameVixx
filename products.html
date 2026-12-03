@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shop | FrameVix</title>
+  <meta name="description" content="FrameVix is a menswear label for relaxed tailoring, heavy cotton and quiet colour.">
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/products.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-page="shop">
+<div class="announce">Free shipping above &#8377;3,000 &nbsp;&middot;&nbsp; 30-day easy returns</div>
+<header class="site-header">
+  <div class="bar">
+    <button class="icon-btn burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="drawer"><span></span><span></span></button>
+    <a class="logo" href="index.html" aria-label="FrameVix home">
+      <img src="assets/icons/mark.svg" alt="" width="26" height="30">
+      <span>FrameVix</span>
+    </a>
+    <nav class="main-nav" aria-label="Main"><a href="index.html">Home</a><a href="products.html" class="active">Shop</a><a href="index.html#lookbook">Lookbook</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav>
+    <div class="actions">
+      <button class="icon-btn" id="searchToggle" aria-label="Search">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+      </button>
+      <a class="icon-btn cart-link" href="cart.html" aria-label="Cart">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14l-1 12H6zM9 8V6a3 3 0 016 0v2"/></svg>
+        <span class="cart-count">0</span>
+      </a>
+    </div>
+  </div>
+  <form class="search-bar" id="searchBar" action="products.html" method="get" role="search">
+    <input type="search" name="q" placeholder="Search hoodies, trousers, sneakers" aria-label="Search products">
+    <button class="btn small" type="submit">Search</button>
+  </form>
+</header>
+<div class="drawer" id="drawer">
+  <nav aria-label="Mobile"><a href="index.html">Home</a><a href="products.html" class="active">Shop</a><a href="index.html#lookbook">Lookbook</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav>
+  <p class="drawer-note">Fashion beyond trends.</p>
+</div>
+<main>
+
+<section class="page-top">
+  <h1>The collection</h1>
+  <p>Every piece, shot on us and tested on repeat wear.</p>
+</section>
+<section class="shop">
+  <div class="toolbar">
+    <label class="search-field">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+      <input type="search" id="shopSearch" placeholder="Search the collection" aria-label="Search the collection">
+    </label>
+    <label class="sort">
+      <span>Sort by</span>
+      <select id="shopSort">
+        <option value="featured">Featured</option>
+        <option value="low">Price, low to high</option>
+        <option value="high">Price, high to low</option>
+      </select>
+    </label>
+  </div>
+  <div class="chips" id="chips" role="group" aria-label="Filter by category"></div>
+  <p class="count" id="resultCount">&nbsp;</p>
+  <div class="grid" id="shopGrid"></div>
+  <div class="empty" id="emptyShop" hidden>
+    <h2>Nothing matches that</h2>
+    <p>Try a shorter search word, or clear the filters to see every piece.</p>
+    <button class="btn" id="clearFilters">Clear filters</button>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="foot-grid">
+    <div class="foot-brand">
+      <a class="logo light" href="index.html"><img src="assets/icons/mark-light.svg" alt="" width="26" height="30"><span>FrameVix</span></a>
+      <p>Relaxed tailoring, heavy cotton and quiet colour. Dress better, live bolder.</p>
+    </div>
+    <div>
+      <h4>Shop</h4>
+      <a href="products.html?cat=Tops">Tops</a>
+      <a href="products.html?cat=Outerwear">Outerwear</a>
+      <a href="products.html?cat=Bottoms">Bottoms</a>
+      <a href="products.html?cat=Footwear">Footwear</a>
+    </div>
+    <div>
+      <h4>Studio</h4>
+      <a href="about.html">About us</a>
+      <a href="contact.html">Contact</a>
+      <a href="cart.html">Your cart</a>
+      <a href="checkout.html">Checkout</a>
+    </div>
+    <div>
+      <h4>Say hello</h4>
+      <a href="mailto:hello@framevix.in">hello@framevix.in</a>
+      <a href="contact.html">Pune, Maharashtra</a>
+      <a href="contact.html">Mon to Sat, 10am to 7pm</a>
+    </div>
+  </div>
+  <div class="foot-end">
+    <p>&copy; 2026 FrameVix. A frontend portfolio project, no real orders are taken.</p>
+  </div>
+</footer>
+<script src="js/products.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

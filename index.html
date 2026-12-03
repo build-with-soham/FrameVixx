@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FrameVix | Fashion beyond trends</title>
+  <meta name="description" content="FrameVix is a menswear label for relaxed tailoring, heavy cotton and quiet colour.">
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/products.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-page="home">
+<div class="announce">Free shipping above &#8377;3,000 &nbsp;&middot;&nbsp; 30-day easy returns</div>
+<header class="site-header">
+  <div class="bar">
+    <button class="icon-btn burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="drawer"><span></span><span></span></button>
+    <a class="logo" href="index.html" aria-label="FrameVix home">
+      <img src="assets/icons/mark.svg" alt="" width="26" height="30">
+      <span>FrameVix</span>
+    </a>
+    <nav class="main-nav" aria-label="Main"><a href="index.html" class="active">Home</a><a href="products.html">Shop</a><a href="index.html#lookbook">Lookbook</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav>
+    <div class="actions">
+      <button class="icon-btn" id="searchToggle" aria-label="Search">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+      </button>
+      <a class="icon-btn cart-link" href="cart.html" aria-label="Cart">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14l-1 12H6zM9 8V6a3 3 0 016 0v2"/></svg>
+        <span class="cart-count">0</span>
+      </a>
+    </div>
+  </div>
+  <form class="search-bar" id="searchBar" action="products.html" method="get" role="search">
+    <input type="search" name="q" placeholder="Search hoodies, trousers, sneakers" aria-label="Search products">
+    <button class="btn small" type="submit">Search</button>
+  </form>
+</header>
+<div class="drawer" id="drawer">
+  <nav aria-label="Mobile"><a href="index.html" class="active">Home</a><a href="products.html">Shop</a><a href="index.html#lookbook">Lookbook</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav>
+  <p class="drawer-note">Fashion beyond trends.</p>
+</div>
+<main>
+
+<section class="hero">
+  <div class="hero-copy">
+    <p class="season"><img src="assets/icons/star.svg" alt="" width="14" height="14"> Autumn and winter edit, 2026</p>
+    <h1><span>Fashion</span><span>beyond</span><span>trends.</span></h1>
+    <p class="hero-text">Relaxed tailoring, heavy cotton and quiet colour. Pieces made to be worn on repeat, in the tones of a warm room at four in the afternoon.</p>
+    <div class="hero-cta">
+      <a class="btn" href="products.html">Shop the collection</a>
+      <a class="btn ghost" href="#lookbook">See the lookbook</a>
+    </div>
+  </div>
+  <div class="hero-art">
+    <div class="arch-back"></div>
+    <div class="arch-img"><img src="assets/images/hero-arch.jpg" alt="Model in a bone overshirt and black trousers, seated in a leather chair" fetchpriority="high"></div>
+    <svg class="orbit" viewBox="0 0 600 300" fill="none" aria-hidden="true"><ellipse cx="300" cy="150" rx="285" ry="95" transform="rotate(-14 300 150)" stroke="#221F1D" stroke-width="1"/></svg>
+    <img class="spark" src="assets/icons/star.svg" alt="" width="30" height="30">
+    <a class="float-card" href="product-details.html?id=2">
+      <img src="assets/images/polo.jpg" alt="">
+      <span><b>Cocoa Knit Polo</b><em>&#8377;2,499</em></span>
+    </a>
+    <p class="vertical">Wear your attitude.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="sec-head" data-reveal>
+    <h2>Shop by category</h2>
+    <a class="text-link" href="products.html">View everything</a>
+  </div>
+  <div class="cats">
+    <a class="cat" href="products.html?cat=Tops"><span class="cat-img"><img src="assets/images/hoodie.jpg" alt="" loading="lazy"></span><span class="cat-name">Tops</span><span class="cat-n">3 pieces</span></a>
+    <a class="cat" href="products.html?cat=Outerwear"><span class="cat-img"><img src="assets/images/overshirt.jpg" alt="" loading="lazy"></span><span class="cat-name">Outerwear</span><span class="cat-n">1 piece</span></a>
+    <a class="cat" href="products.html?cat=Bottoms"><span class="cat-img"><img src="assets/images/cargo.jpg" alt="" loading="lazy"></span><span class="cat-name">Bottoms</span><span class="cat-n">3 pieces</span></a>
+    <a class="cat" href="products.html?cat=Footwear"><span class="cat-img"><img src="assets/images/sneakers.jpg" alt="" loading="lazy"></span><span class="cat-name">Footwear</span><span class="cat-n">1 piece</span></a>
+    <a class="cat" href="products.html?cat=Accessories"><span class="cat-img"><img src="assets/images/watch.jpg" alt="" loading="lazy"></span><span class="cat-name">Accessories</span><span class="cat-n">1 piece</span></a>
+  </div>
+</section>
+
+<section class="section tint">
+  <div class="sec-head">
+    <div>
+      <h2>Trending this month</h2>
+      <p class="sub">What people are adding first.</p>
+    </div>
+    <a class="text-link" href="products.html">Shop all</a>
+  </div>
+  <div class="grid" id="trendingGrid"></div>
+</section>
+
+<section class="lookbook" id="lookbook">
+  <img src="assets/images/poster-bolder.jpg" alt="Model in a cocoa knit polo and ecru trousers sitting against a sunlit wall" loading="lazy">
+  <div class="look-card">
+    <h2>The cocoa edit</h2>
+    <p>Deep brown knits against warm stone trousers. Four pieces that look best next to each other.</p>
+    <a class="btn light" href="products.html?cat=Tops">Shop the edit</a>
+  </div>
+</section>
+
+<section class="section">
+  <div class="sec-head">
+    <div>
+      <h2>Best sellers</h2>
+      <p class="sub">The pieces that keep selling out and coming back.</p>
+    </div>
+  </div>
+  <div class="grid best" id="bestGrid"></div>
+</section>
+
+<section class="perks">
+  <div><img src="assets/icons/truck.svg" alt="" width="30" height="30"><p><b>Free shipping</b>On orders above &#8377;3,000</p></div>
+  <div><img src="assets/icons/return.svg" alt="" width="30" height="30"><p><b>30-day returns</b>Unworn pieces, no questions</p></div>
+  <div><img src="assets/icons/secure.svg" alt="" width="30" height="30"><p><b>Secure payment</b>UPI, cards and cash on delivery</p></div>
+  <div><img src="assets/icons/fabric.svg" alt="" width="30" height="30"><p><b>Heavy fabrics</b>Cotton from 220 to 420 gsm</p></div>
+</section>
+
+<section class="news">
+  <div class="news-in">
+    <img class="news-mark" src="assets/icons/mark-light.svg" alt="" width="44" height="52">
+    <h2>Get first look at every drop</h2>
+    <p>One email a month. New pieces, restocks and early access. Nothing else.</p>
+    <form class="news-form" id="newsForm" novalidate>
+      <input type="email" placeholder="Your email address" aria-label="Email address">
+      <button class="btn light" type="submit">Join the list</button>
+    </form>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="foot-grid">
+    <div class="foot-brand">
+      <a class="logo light" href="index.html"><img src="assets/icons/mark-light.svg" alt="" width="26" height="30"><span>FrameVix</span></a>
+      <p>Relaxed tailoring, heavy cotton and quiet colour. Dress better, live bolder.</p>
+    </div>
+    <div>
+      <h4>Shop</h4>
+      <a href="products.html?cat=Tops">Tops</a>
+      <a href="products.html?cat=Outerwear">Outerwear</a>
+      <a href="products.html?cat=Bottoms">Bottoms</a>
+      <a href="products.html?cat=Footwear">Footwear</a>
+    </div>
+    <div>
+      <h4>Studio</h4>
+      <a href="about.html">About us</a>
+      <a href="contact.html">Contact</a>
+      <a href="cart.html">Your cart</a>
+      <a href="checkout.html">Checkout</a>
+    </div>
+    <div>
+      <h4>Say hello</h4>
+      <a href="mailto:hello@framevix.in">hello@framevix.in</a>
+      <a href="contact.html">Pune, Maharashtra</a>
+      <a href="contact.html">Mon to Sat, 10am to 7pm</a>
+    </div>
+  </div>
+  <div class="foot-end">
+    <p>&copy; 2026 FrameVix. A frontend portfolio project, no real orders are taken.</p>
+  </div>
+</footer>
+<script src="js/products.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
